@@ -1,0 +1,13 @@
+node_modules
+
+/.cache
+/build
+coverage
+
+# env files — .env.example is the one that must be committed
+.env
+.env.*
+!.env.example
+
+.DS_Store
+*.log
