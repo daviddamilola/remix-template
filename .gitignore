@@ -1,0 +1,14 @@
+.DS_Store
+/node_modules/
+coverage
+
+# React Router
+/.react-router/
+/build/
+
+# env files — .env.example is the one that must be committed
+.env
+.env.*
+!.env.example
+
+*.log

@@ -1,0 +1,15 @@
+node_modules
+build
+.react-router
+coverage
+.git
+.github
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Dockerfile
+.dockerignore
+README.md
+docs
